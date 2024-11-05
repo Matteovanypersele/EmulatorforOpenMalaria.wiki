@@ -1,6 +1,6 @@
 # Introduction
 
-Complex simulation models are often used in epidemiology to understand and predict the spread of diseases. However, these models are computationally expensive, making real-time forecasting, calibration, and sensitivity analyses challenging. The objective of this GitLab project is to develop an Emulator to address these problems. An emulator is a surrogate model that approximates the output of a computationally expensive simulation model. Emulators are trained using existing data and can quickly generate predictions for new inputs.
+Complex simulation models are often used in epidemiology to understand and predict the spread of diseases. However, these models are computationally expensive, making real-time forecasting, calibration, and sensitivity analyses challenging. The objective of this project is to develop an Emulator to address these problems. An emulator is a surrogate model that approximates the output of a computationally expensive simulation model. Emulators are trained using existing data and can quickly generate predictions for new inputs.
 
 # User Guide
 
